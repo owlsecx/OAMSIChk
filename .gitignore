@@ -1,0 +1,6 @@
+/OAMSIChk
+*.exe
+*.test
+*.out
+dist/
+build/
