@@ -6,7 +6,7 @@
 //
 //	Author  : khaled.s.haddad
 //	Website : owlsec.org
-//	Version : 1.0.0  — Professional Edition
+//	Version : 1.0  — Professional Edition
 //	License : MIT
 //	Go      : 1.21+  (standard library only)
 //	Purpose : DEFENSIVE / blue-team. Scans PowerShell/scripts and
@@ -15,7 +15,7 @@
 //	          payloads, and maps every hit to MITRE ATT&CK. It
 //	          reads data only — it patches or bypasses nothing.
 //
-//	Changelog v1.0.0
+//	Changelog v1.0
 //	─────────────────────────────────────────────────────────
 //	[NEW]  OWL Professional UI: cyan/magenta palette, ANSI
 //	       Shadow banner, ◈ headers, ┌─ sections, help screen
