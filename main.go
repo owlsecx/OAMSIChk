@@ -7,7 +7,7 @@
 //	Author  : khaled.s.haddad
 //	Website : owlsec.org
 //	Version : 1.0  — Professional Edition
-//	License : MIT
+//	License : GPL-3.0
 //	Go      : 1.21+  (standard library only)
 //	Purpose : DEFENSIVE / blue-team. Scans PowerShell/scripts and
 //	          files you already have for AMSI-bypass, ETW-patching
